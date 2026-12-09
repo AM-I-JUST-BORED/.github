@@ -26,6 +26,7 @@ Projects worth checking out:
 
 | Project | Description |
 |---|---|
+| **Production Dependency Security Audit** | An automated GitHub security auditing system that monitors production npm dependencies across owned repositories. It discovers monorepo package roots, scans dependencies on the `main` branch, generates structured security reports, and publishes centralized results to a private GitHub Gist. Integrated with Shields.io, it provides continuously updated security badges without modifying repository files or cluttering project histories. |
 | **Git History Rewriter** | A desktop application for safely rewriting Git history, managing commit identities, and migrating repositories. |
 | More coming... | Because apparently, one project is never enough. |
 
